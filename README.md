@@ -1,6 +1,6 @@
 ## Hi, I'm Sai Divya Alla
 
-Software Engineer with 4+ years of experience in SQL Server, C# and .NET, now moving into **data analytics**.
+Data Analyst with 4+ years of experience working with SQL and business data.
 
 **Focus:** turning data into clear answers and recommendations for business teams.
 
